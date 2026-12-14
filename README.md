@@ -24,7 +24,7 @@ It works with Gemini or OpenRouter, chosen in `.env`.
 
 ## Setup
 
-Python 3.10 or newer.
+Python 3.11 or newer.
 
 ```bash
 python -m venv .venv
