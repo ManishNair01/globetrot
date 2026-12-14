@@ -1,0 +1,2 @@
+# build.py hashes these files, so line endings must be the same on every system.
+super-travel/** text eol=lf
